@@ -1,9 +1,9 @@
 # ChinaMax_Fixed —— 经国内 DNS 实测校验的中国大陆域名集合
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
-# GeoLite2 构建于 2026-11-24
-# 生成 2026-11-27 20:33:09 UTC
-# 上游 113512 条 → 保留 81078 条
+# GeoLite2 构建于 2026-11-27
+# 生成 2026-11-28 20:32:57 UTC
+# 上游 113512 条 → 保留 81083 条
 
 payload:
   - '+.0.zone'
@@ -10043,6 +10043,7 @@ payload:
   - '+.bilibilitoy.com'
   - '+.bilicdn1.com'
   - '+.bilicdn2.com'
+  - '+.bilicdn3.com'
   - '+.bilicdn4.com'
   - '+.bilicdn5.com'
   - '+.bilicomic.com'
@@ -10451,6 +10452,7 @@ payload:
   - '+.bjhtzsgs.com'
   - '+.bjhuaxin.com'
   - '+.bjhuizhu.com'
+  - '+.bjhwbr.com'
   - '+.bjhwtx.com'
   - '+.bjhwxy.com'
   - '+.bjhx110.com'
@@ -28025,6 +28027,7 @@ payload:
   - '+.gxabd.net'
   - '+.gxadt.com'
   - '+.gxadwh.com'
+  - '+.gxaedu.com'
   - '+.gxaids.com'
   - '+.gxairlines.com'
   - '+.gxaixier.com'
@@ -41829,6 +41832,7 @@ payload:
   - '+.kingbank.com'
   - '+.kingbos.com'
   - '+.kingbrother.com'
+  - '+.kingcheergame.com'
   - '+.kingcloudad.com'
   - '+.kingcms.com'
   - '+.kingdee-soft.com'
@@ -74603,6 +74607,7 @@ payload:
   - '+.yima.world'
   - '+.yima88.com'
   - '+.yimaitongdao.com'
+  - '+.yimao.net'
   - '+.yimapay.com'
   - '+.yimashijie.com'
   - '+.yimeichu.com'
