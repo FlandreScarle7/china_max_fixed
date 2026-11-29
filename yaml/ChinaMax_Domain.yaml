@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-11-27
-# 生成 2026-11-28 20:32:57 UTC
-# 上游 113512 条 → 保留 81083 条
+# 生成 2026-11-29 20:33:08 UTC
+# 上游 113512 条 → 保留 81089 条
 
 payload:
   - '+.0.zone'
@@ -4177,6 +4177,7 @@ payload:
   - '+.5rs.me'
   - '+.5s5j.com'
   - '+.5s886.com'
+  - '+.5seals.com'
   - '+.5shubook.com'
   - '+.5snow.com'
   - '+.5sw.com'
@@ -8765,6 +8766,7 @@ payload:
   - '+.bainaruibusiness.com'
   - '+.baineng.cc'
   - '+.bainmedical.net'
+  - '+.bainus.com'
   - '+.baiousen.com'
   - '+.baiozhuntuixing.com'
   - '+.baipu365.com'
@@ -15505,6 +15507,7 @@ payload:
   - '+.cloudfront.cn'
   - '+.cloudgoing.com'
   - '+.cloudguarding.com'
+  - '+.cloudgx.net'
   - '+.cloudhin.com'
   - '+.cloudhuaihua.com'
   - '+.cloudhvacr.com'
@@ -21360,6 +21363,7 @@ payload:
   - '+.dzsjtjt.com'
   - '+.dzsm.com'
   - '+.dzsrcw.com'
+  - '+.dzst999.com'
   - '+.dzszlsyxgs.com'
   - '+.dztester.com'
   - '+.dztugongbu.net'
@@ -72466,6 +72470,7 @@ payload:
   - '+.xmonecode.com'
   - '+.xmov.ai'
   - '+.xmpaoyou.com'
+  - '+.xmparking.net'
   - '+.xmpbjl.com'
   - '+.xmpcba.com'
   - '+.xmqianzun.com'
@@ -73325,6 +73330,7 @@ payload:
   - '+.xytcw.vip'
   - '+.xytfy.com'
   - '+.xytjcpj.com'
+  - '+.xytsoft.com'
   - '+.xytzg.com'
   - '+.xyuncloud.com'
   - '+.xyunqi.com'
