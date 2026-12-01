@@ -1,9 +1,9 @@
 # ChinaMax_Fixed —— 经国内 DNS 实测校验的中国大陆域名集合
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
-# GeoLite2 构建于 2026-11-27
-# 生成 2026-11-30 20:33:06 UTC
-# 上游 113515 条 → 保留 81095 条
+# GeoLite2 构建于 2026-12-01
+# 生成 2026-12-01 20:33:06 UTC
+# 上游 113546 条 → 保留 81125 条
 
 .0.zone
 .000.link
@@ -2126,6 +2126,7 @@
 .315banzhao.com
 .315i.com
 .315img.com
+.315jiage.cn
 .315mro.com
 .315online.com
 .315tech.com
@@ -9135,6 +9136,7 @@
 .baoxinleasing.com
 .baoxins.com
 .baoxiu.net
+.baoxuexi.cn
 .baoxuexi.com
 .baoxuexiedu.com
 .baoyegroup.com
@@ -12593,6 +12595,7 @@
 .cctv-star.com
 .cctv.cn
 .cctv.com
+.cctv.com.cn
 .cctv18.com
 .cctv4g.com
 .cctvctpc.com
@@ -14299,6 +14302,7 @@
 .chinahorse.org
 .chinahotelgz.com
 .chinahpa.org
+.chinahpsy.com
 .chinahqjjw.com
 .chinahr.com
 .chinahrt.com
@@ -15636,6 +15640,7 @@
 .cmea-crtc.com
 .cmec.com
 .cmechina.net
+.cmecloud.cn
 .cmeii.com
 .cmenergyshipping.com
 .cmer.com
@@ -16675,6 +16680,7 @@
 .coobos.com
 .cooboys.com
 .coocaa.com
+.coocaatv.com
 .coocare.com
 .coodesker.com
 .coodir.com
@@ -17637,6 +17643,7 @@
 .cs30.net
 .cs451.com
 .cs53.com
+.csair.cn
 .csair.com
 .csairdutyfree.com
 .csairshop.com
@@ -18999,6 +19006,7 @@
 .dayezheng.com
 .dayhao.com
 .dayhellohotel.com
+.dayi.org.cn
 .dayi100.com
 .dayifund.org
 .dayihangqing.com
@@ -21767,6 +21775,7 @@
 .ecoprint.tech
 .ecouser.net
 .ecovacsgroup.com
+.ecpan.cn
 .ecphk.com
 .ecplf.com
 .ecpsrplus.com
@@ -41884,6 +41893,7 @@
 .kingsoft-office-service.com
 .kingsoft.com
 .kingsoft.net
+.kingsrich.com
 .kingstartech.com
 .kingston.group
 .kingstronbio.com
@@ -43406,6 +43416,7 @@
 .leadclimb.org
 .leaddo.com
 .leader-e.com
+.leader.com.cn
 .leader609.com
 .leaderhero.com
 .leaderlawyer.com
@@ -47009,6 +47020,7 @@
 .meiyue.com
 .meiyujt.net
 .meiyuko.com
+.meizgd.com
 .meizhan.com
 .meizhandian.com
 .meizhanggui.cc
@@ -48631,6 +48643,7 @@
 .mydical.com
 .mydidadi.com
 .mydigi.net
+.mydigit.cn
 .mydigit.net
 .mydnns.com
 .mydnspod.net
@@ -49107,6 +49120,7 @@
 .nbcyts.com
 .nbd.com.cn
 .nbdavid.com
+.nbdeli.cn
 .nbdeli.com
 .nbdeli.net
 .nbdeyy.com
@@ -51954,6 +51968,7 @@
 .pantower.com
 .pantrysbest.com
 .pantuitui.com
+.pantum.cn
 .pantum.com
 .panxsoft.com
 .panyiyun.com
@@ -53938,7 +53953,9 @@
 .qifeizn.com
 .qifeng-safety.com
 .qifeng.com
+.qifu.com
 .qifu.me
+.qifu.tech
 .qifuip.com
 .qigonggate.com
 .qigousoft.com
@@ -56034,6 +56051,7 @@
 .rongzi.com
 .ronpharm.com
 .ronsen.com
+.ronshen.com.cn
 .rontgens.com
 .roobo.com
 .rooee.com
@@ -56390,6 +56408,7 @@
 .ruubypay.com
 .ruvar.com
 .ruxiaoyi.com
+.ruyi.cn
 .ruyig.com
 .ruyigou.com
 .ruyiqiming.com
@@ -56683,6 +56702,7 @@
 .sanguocard.com
 .sanguoh5.com
 .sanguoq.com
+.sanguosha.cn
 .sanguosha.com
 .sanguows.com
 .sanguozz.com
@@ -58505,6 +58525,7 @@
 .shengejing.com
 .shengenqianzheng.com
 .shengfajiaohua.com
+.shengfm.cn
 .shenghefilms.com
 .shengheplastic.com
 .shenghongpec.com
@@ -58802,6 +58823,7 @@
 .shihuantong.com
 .shihuishuo.com
 .shihuo.cn
+.shihuocdn.cn
 .shijiala.com
 .shijian.cc
 .shijian.org
@@ -60962,6 +60984,7 @@
 .spark-page7.com
 .spark-page8.com
 .spark-page9.com
+.sparke.cn
 .sparkletour.com
 .sparknexa.com
 .spasvo.com
@@ -61455,6 +61478,7 @@
 .stylechina.com
 .styles-sys.com
 .stzc.com
+.stzy.com
 .stzzx.com
 .su-jiao.com
 .su-long.com
@@ -63719,6 +63743,7 @@
 .tel01.com
 .telaideyouxue.com
 .teld.net
+.teleai.com.cn
 .telecomhr.com
 .telefen.com
 .teleinfoo.com
@@ -66072,6 +66097,7 @@
 .ucdchina.com
 .ucdok.com
 .ucdrs.net
+.uce.cn
 .ucfly.com
 .ucg.cn
 .ucgslb.com
@@ -66939,6 +66965,7 @@
 .victorybio.com
 .viczz.com
 .viday.org
+.vidda.tv
 .videaba.com
 .videasoft.com
 .videocc.net
@@ -68188,6 +68215,7 @@
 .weilenicetime.com
 .weileryiyt.com
 .weiliangsport.com
+.weiling.cn
 .weiling520.com
 .weilingapp.com
 .weilinggame.com
@@ -68450,6 +68478,7 @@
 .wenlvnews.com
 .wenlvpai.com
 .wenmi114.com
+.wenming.cn
 .wenneart.com
 .wenqy.com
 .wenrouge.com
@@ -76033,6 +76062,7 @@
 .ysok.net
 .ysol.com
 .ysosuo.com
+.yspapp.cn
 .ysrencai.com
 .ysrh.com
 .ysrzdb.com
