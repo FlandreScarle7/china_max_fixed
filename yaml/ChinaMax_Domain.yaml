@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-01
-# 生成 2026-12-01 20:33:06 UTC
-# 上游 113546 条 → 保留 81125 条
+# 生成 2026-12-02 20:33:03 UTC
+# 上游 113552 条 → 保留 81131 条
 
 payload:
   - '+.0.zone'
@@ -17980,6 +17980,7 @@ payload:
   - '+.ctssd.com'
   - '+.ctszh.com'
   - '+.ctszs.com'
+  - '+.cttic.cn'
   - '+.cttms.com'
   - '+.cttq.com'
   - '+.cttv.co'
@@ -25809,6 +25810,7 @@ payload:
   - '+.gdolai.com'
   - '+.gdou.com'
   - '+.gdpace.com'
+  - '+.gdpass.com'
   - '+.gdpcdz.com'
   - '+.gdpengquan.com'
   - '+.gdpysc.com'
@@ -29914,6 +29916,8 @@ payload:
   - '+.gzmpc.com'
   - '+.gzmri.com'
   - '+.gzmstech.com'
+  - '+.gzmtr.cc'
+  - '+.gzmtr.cn'
   - '+.gzmtr.com'
   - '+.gzmtrticket.com'
   - '+.gzmylike.com'
@@ -42775,6 +42779,7 @@ payload:
   - '+.kxxsc.com'
   - '+.kxyyf.com'
   - '+.ky-express.com'
+  - '+.ky.cc'
   - '+.ky.live'
   - '+.ky5yx.com'
   - '+.ky6yx.com'
@@ -58663,6 +58668,7 @@ payload:
   - '+.shenzhenew.com'
   - '+.shenzhenjgw.com'
   - '+.shenzhenmakerfaire.com'
+  - '+.shenzhenmc.com'
   - '+.shenzhenshuixie.com'
   - '+.shenzhentong.com'
   - '+.shenzhentour.com'
