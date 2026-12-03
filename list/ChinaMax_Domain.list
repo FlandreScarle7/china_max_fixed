@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-01
-# 生成 2026-12-02 20:33:03 UTC
-# 上游 113552 条 → 保留 81131 条
+# 生成 2026-12-03 20:33:18 UTC
+# 上游 113566 条 → 保留 81144 条
 
 .0.zone
 .000.link
@@ -20480,6 +20480,7 @@
 .donggaoshiye.com
 .dongguanguoyao.com
 .dongguantoday.com
+.dongguantong.com.cn
 .donghaidl.com
 .donghaifunds.com
 .donghaileasing.com
@@ -26209,6 +26210,7 @@
 .gexings.com
 .geyawatch.com
 .geyevalve.com
+.geyifudi.com
 .geyoukj.com
 .gezida.com
 .gezipu8.net
@@ -35344,7 +35346,10 @@
 .hzmdch.com
 .hzmeizhuo.com
 .hzmest.com
+.hzmetro.cn
 .hzmetro.com
+.hzmetro.com.cn
+.hzmetro.net
 .hzmgdj.com
 .hzmkdq.com
 .hzmobius.com
@@ -36125,6 +36130,7 @@
 .ifengli.com
 .ifenglian.com
 .ifenglife.com
+.ifengmap.com
 .ifengpai.com
 .ifengqun.com
 .ifengwoo.com
@@ -48386,7 +48392,9 @@
 .mtnets.com
 .mtnets.net
 .mtoou.info
+.mtr.bj.cn
 .mtrmart.com
+.mtrsz.com.cn
 .mtschina.com
 .mtsjgf.com
 .mtspark.com
@@ -58188,6 +58196,7 @@
 .shanghaining.com
 .shanghaionstar.com
 .shanghaiparker.com
+.shanghaipass.com.cn
 .shanghaipower.com
 .shanghaiqihu.com
 .shanghaiqilu.com
@@ -60405,6 +60414,7 @@
 .smartmidea.net
 .smartmore.com
 .smartoct.com
+.smartont.net
 .smartpigai.com
 .smartpoweriot.com
 .smartqilu.net
@@ -72468,6 +72478,8 @@
 .xmfish.com
 .xmfls.net
 .xmfunny.com
+.xmgdjt.com.cn
+.xmgdjt.net.cn
 .xmgps.com
 .xmgsd.com
 .xmgslx.com
@@ -72572,6 +72584,7 @@
 .xn--6xv710dola.net
 .xn--9myo55bi8l.com
 .xn--btvs3aw8fhtbms310k.com
+.xn--ces58mzziik1c.com
 .xn--cesx3oukw29l.com
 .xn--cjztj18l.com
 .xn--cpqr0dg9g4t0fodaq5c.com
