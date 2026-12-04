@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-01
-# 生成 2026-12-03 20:33:18 UTC
-# 上游 113566 条 → 保留 81144 条
+# 生成 2026-12-04 20:33:04 UTC
+# 上游 113566 条 → 保留 81147 条
 
 payload:
   - '+.0.zone'
@@ -18434,7 +18434,6 @@ payload:
   - '+.d00.net'
   - '+.d03jd.com'
   - '+.d05512bf210292.beer'
-  - '+.d0bf4234011011.beer'
   - '+.d11180a781015.beer'
   - '+.d1226c9c010311.beer'
   - '+.d163.net'
@@ -26567,6 +26566,7 @@ payload:
   - '+.glassmicro.com'
   - '+.glavo.site'
   - '+.glaway.com'
+  - '+.glawyer.net'
   - '+.glbaishen.com'
   - '+.glbdns.com'
   - '+.glby118.com'
@@ -38549,6 +38549,7 @@ payload:
   - '+.jijiagames.com'
   - '+.jijiang5.com'
   - '+.jijiangep.com'
+  - '+.jijianzhineng.com'
   - '+.jijiaoyu.com'
   - '+.jijie168.com'
   - '+.jijigugu.club'
@@ -48235,6 +48236,7 @@ payload:
   - '+.mozouyan.com'
   - '+.mp.cc'
   - '+.mp17.com'
+  - '+.mp4ba.com'
   - '+.mpacc.cc'
   - '+.mpacc.com'
   - '+.mpacc.net'
@@ -72260,6 +72262,7 @@ payload:
   - '+.xizice.com'
   - '+.xiziiparking.com'
   - '+.xiziquan.com'
+  - '+.xiziwang.net'
   - '+.xj-etyy.com'
   - '+.xj-tianye.com'
   - '+.xj-zp.com'
