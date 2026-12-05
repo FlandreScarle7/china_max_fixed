@@ -1,9 +1,9 @@
 # ChinaMax_Fixed —— 经国内 DNS 实测校验的中国大陆域名集合
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
-# GeoLite2 构建于 2026-12-01
-# 生成 2026-12-04 20:33:04 UTC
-# 上游 113566 条 → 保留 81147 条
+# GeoLite2 构建于 2026-12-04
+# 生成 2026-12-05 20:32:58 UTC
+# 上游 113566 条 → 保留 81155 条
 
 .0.zone
 .000.link
@@ -1477,6 +1477,7 @@
 .18zw.com
 .190.vip
 .1900.live
+.1900m.com
 .1903beer.com
 .1903it.com
 .1905.com
@@ -8473,6 +8474,7 @@
 .ayuren.com
 .ayuyun.com
 .ayw.ink
+.ayx.com
 .ayx.net
 .ayzzxx.com
 .az009.com
@@ -41126,6 +41128,7 @@
 .k-boxing.com
 .k-dyn.com
 .k-kbox.com
+.k12.vip
 .k12china.com
 .k12zx.com
 .k165.com
@@ -41593,6 +41596,7 @@
 .keewin.com
 .keey.sh
 .kefeijn.com
+.kefenxi.com
 .kefoo.com
 .kefuzixun.net
 .kefuzu.com
@@ -45619,6 +45623,7 @@
 .lvyidoor.com
 .lvyinba.com
 .lvyou168.net
+.lvyouf.com
 .lvyoukan.com
 .lvyounong.com
 .lvyouw.net
@@ -46716,6 +46721,7 @@
 .mdown.asia
 .mdrmyy.com
 .mdsin.com
+.mdsmos.com
 .mdsyzx.com
 .mdtmcu.com
 .mdtu.com
@@ -69580,6 +69586,7 @@
 .wonadea.com
 .wonder-link.net
 .wondercv.com
+.wonderful-pr.com
 .wonderfulsz.com
 .wonderjk.com
 .wonderkun.cc
@@ -76058,6 +76065,7 @@
 .ysemi.com
 .ysepan.com
 .ysepay.com
+.ysext.com
 .ysfog.com
 .ysgfood.com
 .ysgtg.com
