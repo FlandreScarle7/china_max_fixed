@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-04
-# 生成 2026-12-05 20:32:58 UTC
-# 上游 113566 条 → 保留 81155 条
+# 生成 2026-12-06 20:33:00 UTC
+# 上游 113566 条 → 保留 81159 条
 
 payload:
   - '+.0.zone'
@@ -4917,6 +4917,7 @@ payload:
   - '+.8295099d311031.beer'
   - '+.82987977.com'
   - '+.82d5d0e4f10291.beer'
+  - '+.82e0dd98d1edbbb1.com'
   - '+.82ip.com'
   - '+.830096.com'
   - '+.83152222.com'
@@ -10056,6 +10057,7 @@ payload:
   - '+.bilicdn5.com'
   - '+.bilicomic.com'
   - '+.bilicomics.com'
+  - '+.biligame.co'
   - '+.biligame.com'
   - '+.biligo.com'
   - '+.biligx.com'
@@ -20573,6 +20575,7 @@ payload:
   - '+.dooioo.com'
   - '+.dookay.com'
   - '+.dooland.com'
+  - '+.doonsec.com'
   - '+.dooo.cc'
   - '+.doooor.com'
   - '+.doooor.net'
@@ -54529,6 +54532,7 @@ payload:
   - '+.qphospital.com'
   - '+.qpic.cn'
   - '+.qpjylm.com'
+  - '+.qpkaifa.com'
   - '+.qpmcn.com'
   - '+.qpoc.com'
   - '+.qpwater.com'
