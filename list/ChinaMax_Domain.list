@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-04
-# 生成 2026-12-07 20:33:39 UTC
-# 上游 113566 条 → 保留 81164 条
+# 生成 2026-12-08 20:33:33 UTC
+# 上游 113566 条 → 保留 81167 条
 
 .0.zone
 .000.link
@@ -6894,6 +6894,7 @@
 .aitetech.com
 .aitiancheng.com
 .aitielu.com
+.aitiyu.com
 .aitkcn.com
 .aitntnews.com
 .aito.auto
@@ -10059,6 +10060,7 @@
 .bilicomics.com
 .biligame.co
 .biligame.com
+.biligame.net
 .biligo.com
 .biligx.com
 .biliimg.com
@@ -35695,6 +35697,7 @@
 .ibituo.com
 .ibkcn.com
 .ibl520.com
+.ibloger.net
 .iblue.com
 .ibluefrog.com
 .ibluesocial.com
