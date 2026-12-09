@@ -1,9 +1,9 @@
 # ChinaMax_Fixed —— 经国内 DNS 实测校验的中国大陆域名集合
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
-# GeoLite2 构建于 2026-12-04
-# 生成 2026-12-08 20:33:33 UTC
-# 上游 113566 条 → 保留 81167 条
+# GeoLite2 构建于 2026-12-08
+# 生成 2026-12-09 20:33:40 UTC
+# 上游 113566 条 → 保留 81168 条
 
 payload:
   - '+.0.zone'
@@ -3548,6 +3548,7 @@ payload:
   - '+.51zyzy.com'
   - '+.51zzyjs.com'
   - '+.52-ic.com'
+  - '+.52.vip'
   - '+.520.skin'
   - '+.520520520520520.com'
   - '+.520740.com'
@@ -23983,7 +23984,6 @@ payload:
   - '+.fire233.com'
   - '+.fire2333.com'
   - '+.fire24h.com'
-  - '+.firedata119.com'
   - '+.fireflyacg.com'
   - '+.firegz.com'
   - '+.firerock.tech'
@@ -70327,6 +70327,7 @@ payload:
   - '+.wxwerp.com'
   - '+.wxwjk5.com'
   - '+.wxwzt.com'
+  - '+.wxxfzx.com'
   - '+.wxxrh.com'
   - '+.wxxsjyk.com'
   - '+.wxxsyg.com'
