@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-08
-# 生成 2026-12-09 20:33:40 UTC
-# 上游 113566 条 → 保留 81168 条
+# 生成 2026-12-10 20:33:39 UTC
+# 上游 113572 条 → 保留 81173 条
 
 payload:
   - '+.0.zone'
@@ -8303,6 +8303,7 @@ payload:
   - '+.auto510.com'
   - '+.autoahk.com'
   - '+.autoai.com'
+  - '+.autobaojun.com'
   - '+.autobit.xyz'
   - '+.autobizreview.com'
   - '+.autocamel.com'
@@ -9984,6 +9985,7 @@ payload:
   - '+.bigbangux.com'
   - '+.bigbigai.com'
   - '+.bigbigsun.com'
+  - '+.bigbigwon.com'
   - '+.bigbigwork.com'
   - '+.bigcat.com'
   - '+.bigcoder.xyz'
@@ -10044,6 +10046,7 @@ payload:
   - '+.bili2233.cn'
   - '+.bili23.cn'
   - '+.bili33.cn'
+  - '+.biliapi.com'
   - '+.bilibili.cc'
   - '+.bilibili.cn'
   - '+.bilibili.com'
@@ -10626,6 +10629,7 @@ payload:
   - '+.bjsoho.com'
   - '+.bjsound.com'
   - '+.bjsoyo.com'
+  - '+.bjsptf.com'
   - '+.bjspw.com'
   - '+.bjsrc.com'
   - '+.bjsrmyy.com'
@@ -13626,6 +13630,7 @@ payload:
   - '+.chengdewater.com'
   - '+.chengdu-expat.com'
   - '+.chengduair.com'
+  - '+.chengdubao.com'
   - '+.chengdufanyi.com'
   - '+.chengdun.com'
   - '+.chengdurail.com'
