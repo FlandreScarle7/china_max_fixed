@@ -1,9 +1,9 @@
 # ChinaMax_Fixed —— 经国内 DNS 实测校验的中国大陆域名集合
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
-# GeoLite2 构建于 2026-12-08
-# 生成 2026-12-10 20:33:39 UTC
-# 上游 113572 条 → 保留 81173 条
+# GeoLite2 构建于 2026-12-11
+# 生成 2026-12-11 20:33:43 UTC
+# 上游 113572 条 → 保留 81175 条
 
 payload:
   - '+.0.zone'
@@ -19,6 +19,7 @@ payload:
   - '+.001daima.com'
   - '+.001jm.com'
   - '+.001job.com'
+  - '+.001jp.com'
   - '+.001kd.com'
   - '+.001pp.com'
   - '+.001pt.com'
@@ -2027,6 +2028,7 @@ payload:
   - '+.2emai.com'
   - '+.2f.com'
   - '+.2f24ad2dc10261.beer'
+  - '+.2fa.vip'
   - '+.2facb31bb10272.beer'
   - '+.2fda37d4c10292.beer'
   - '+.2gdt.com'
@@ -5411,6 +5413,7 @@ payload:
   - '+.936u.com'
   - '+.9377j.com'
   - '+.9377ja.com'
+  - '+.9378.com'
   - '+.93913.com'
   - '+.93966.com'
   - '+.93e8209f610272.beer'
@@ -21487,7 +21490,6 @@ payload:
   - '+.e4d0c1f1d1021.beer'
   - '+.e5413.com'
   - '+.e58f8d5eb11032.beer'
-  - '+.e5d9384f510292.beer'
   - '+.e5hc.com'
   - '+.e5n.com'
   - '+.e65u.com'
