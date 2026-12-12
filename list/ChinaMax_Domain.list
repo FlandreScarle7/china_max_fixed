@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-11
-# 生成 2026-12-11 20:33:43 UTC
-# 上游 113572 条 → 保留 81175 条
+# 生成 2026-12-12 20:33:40 UTC
+# 上游 113572 条 → 保留 81178 条
 
 .0.zone
 .000.link
@@ -1499,6 +1499,7 @@
 .195idc.com
 .197.com
 .198358.com
+.19840423.com
 .198526.com
 .1985qg.com
 .1987619.com
@@ -46596,6 +46597,7 @@
 .mayihr.com
 .mayiic.com
 .mayikankan.com
+.mayikt.com
 .mayikt.vip
 .mayima.net
 .mayishebao.com
@@ -64664,6 +64666,7 @@
 .tjtvc.com
 .tjupdi.com
 .tjuzj.com
+.tjwatergroup.com
 .tjwch.com
 .tjwch.org
 .tjwf.com
