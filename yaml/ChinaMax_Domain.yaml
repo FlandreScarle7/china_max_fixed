@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-11
-# 生成 2026-12-13 20:33:05 UTC
-# 上游 113572 条 → 保留 81177 条
+# 生成 2026-12-14 20:33:04 UTC
+# 上游 113572 条 → 保留 81179 条
 
 payload:
   - '+.0.zone'
@@ -60168,6 +60168,7 @@ payload:
   - '+.sjebh.com'
   - '+.sjetdz.com'
   - '+.sjez.com'
+  - '+.sjfcdn.com'
   - '+.sjfh168.com'
   - '+.sjfls6.com'
   - '+.sjfpro.com'
@@ -72639,6 +72640,7 @@ payload:
   - '+.xn--fiqx7ci2whnj.com'
   - '+.xn--fiqz9s'
   - '+.xn--fjq5py34j65v.com'
+  - '+.xn--gmq22ktps713c.cc'
   - '+.xn--it-if7c19g5s4bps5c.com'
   - '+.xn--jh1a128b.com'
   - '+.xn--jpr47zq87axwjc0d.com'
