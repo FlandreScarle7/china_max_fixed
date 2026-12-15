@@ -1,9 +1,9 @@
 # ChinaMax_Fixed —— 经国内 DNS 实测校验的中国大陆域名集合
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
-# GeoLite2 构建于 2026-12-11
-# 生成 2026-12-14 20:33:04 UTC
-# 上游 113572 条 → 保留 81179 条
+# GeoLite2 构建于 2026-12-15
+# 生成 2026-12-15 20:33:09 UTC
+# 上游 113571 条 → 保留 81180 条
 
 .0.zone
 .000.link
@@ -394,6 +394,7 @@
 .06abc.com
 .06climate.com
 .06ee1860c1015.beer
+.07.cc
 .07.la
 .070725.xyz
 .07073.com
