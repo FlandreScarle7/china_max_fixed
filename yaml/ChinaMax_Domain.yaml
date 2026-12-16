@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-15
-# 生成 2026-12-15 20:33:09 UTC
-# 上游 113571 条 → 保留 81180 条
+# 生成 2026-12-16 20:33:13 UTC
+# 上游 113573 条 → 保留 81181 条
 
 payload:
   - '+.0.zone'
@@ -7885,6 +7885,7 @@ payload:
   - '+.applon.net'
   - '+.applysquare.com'
   - '+.applysquare.net'
+  - '+.appmiaoda.com'
   - '+.appmifile.com'
   - '+.appmiu.com'
   - '+.appnode.com'
@@ -25228,7 +25229,6 @@ payload:
   - '+.gafencuchina.com'
   - '+.gaiamount.com'
   - '+.gaiaworkforce.com'
-  - '+.gaibang365.com'
   - '+.gaicas.com'
   - '+.gainchip.com'
   - '+.gainda.net'
@@ -26611,6 +26611,7 @@ payload:
   - '+.glgh.org'
   - '+.glghy.com'
   - '+.glgnmt.com'
+  - '+.glgsoft.com'
   - '+.glgst.com'
   - '+.glgtzc.com'
   - '+.glgyzn.com'
@@ -28737,7 +28738,6 @@ payload:
   - '+.gxkjec.com'
   - '+.gxkjhb.com'
   - '+.gxkjjt.com'
-  - '+.gxkjl.com'
   - '+.gxkjs.com'
   - '+.gxkjzy.com'
   - '+.gxkl.com'
@@ -54625,7 +54625,6 @@ payload:
   - '+.qqtool8.com'
   - '+.qqtu8.com'
   - '+.qquanquan.com'
-  - '+.qqumall.com'
   - '+.qqwewew.com'
   - '+.qqwjx.com'
   - '+.qqxmail.com'
@@ -58250,6 +58249,7 @@ payload:
   - '+.shanghongbei.com'
   - '+.shanghuiai.com'
   - '+.shanghuiyi.com'
+  - '+.shangjieiot.com'
   - '+.shangjilian.com'
   - '+.shangjingsh.com'
   - '+.shangjinssp.com'
@@ -63201,6 +63201,7 @@ payload:
   - '+.ta-shang.com'
   - '+.taagoo.com'
   - '+.tabalt.net'
+  - '+.tabbit.com'
   - '+.tabuzhe.com'
   - '+.tabxexplorer.com'
   - '+.tachangxing.com'
