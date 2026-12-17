@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-15
-# 生成 2026-12-16 20:33:13 UTC
-# 上游 113573 条 → 保留 81181 条
+# 生成 2026-12-17 20:33:15 UTC
+# 上游 113573 条 → 保留 81182 条
 
 payload:
   - '+.0.zone'
@@ -6610,6 +6610,7 @@ payload:
   - '+.aicunfu.com'
   - '+.aida64.cc'
   - '+.aida64cn.com'
+  - '+.aidabest.com'
   - '+.aidai.com'
   - '+.aidaily.com'
   - '+.aidalan.com'
