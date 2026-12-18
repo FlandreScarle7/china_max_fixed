@@ -1,9 +1,9 @@
 # ChinaMax_Fixed —— 经国内 DNS 实测校验的中国大陆域名集合
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
-# GeoLite2 构建于 2026-12-15
-# 生成 2026-12-17 20:33:15 UTC
-# 上游 113573 条 → 保留 81182 条
+# GeoLite2 构建于 2026-12-18
+# 生成 2026-12-18 20:33:14 UTC
+# 上游 113573 条 → 保留 81184 条
 
 payload:
   - '+.0.zone'
@@ -2446,6 +2446,7 @@ payload:
   - '+.365huaer.com'
   - '+.365icl.com'
   - '+.365ime.com'
+  - '+.365jiankang.com'
   - '+.365jq.com'
   - '+.365jw.com'
   - '+.365jz.com'
@@ -26864,6 +26865,7 @@ payload:
   - '+.gobivc.com'
   - '+.gobroadhealthcare-sh.com'
   - '+.gobroadhealthcare.com'
+  - '+.gocagola.com'
   - '+.gocarjourney.com'
   - '+.gocchina.com'
   - '+.gocdn.cc'
@@ -32990,6 +32992,7 @@ payload:
   - '+.hnssyxx.com'
   - '+.hnst.org'
   - '+.hnster.com'
+  - '+.hnstguolu.net'
   - '+.hnstjsjt.com'
   - '+.hnswljt.com'
   - '+.hnswsjy.com'
@@ -67977,7 +67980,6 @@ payload:
   - '+.wddns.net'
   - '+.wdexam.com'
   - '+.wdfangyi.com'
-  - '+.wdfxw.net'
   - '+.wdgf.com'
   - '+.wdiyi.com'
   - '+.wdj21.com'
