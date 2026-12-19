@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-18
-# 生成 2026-12-18 20:33:14 UTC
-# 上游 113573 条 → 保留 81184 条
+# 生成 2026-12-19 20:33:32 UTC
+# 上游 113574 条 → 保留 81190 条
 
 .0.zone
 .000.link
@@ -335,6 +335,7 @@
 .0574bbs.com
 .0574nbjg.com
 .0575bbs.com
+.0575jb.com
 .0575life.com
 .0576qq.com
 .0577-it.com
@@ -2467,6 +2468,7 @@
 .365time.com
 .365ting.com
 .365ttcz.com
+.365vip.com
 .365world.com
 .365xiazai.com
 .365xuet.com
@@ -9855,6 +9857,7 @@
 .bhecard.com
 .bhghy.com
 .bhgjjy.com
+.bhgmarketplace.com
 .bhgroups.com
 .bhgsb.com
 .bhhfsc.com
@@ -13239,6 +13242,7 @@
 .cgtn.com
 .cgtsg.com
 .cgtyhk.com
+.cgtz.com
 .cguardian.com
 .cgufo.com
 .cgutech.com
@@ -24224,6 +24228,7 @@
 .flash8.net
 .flash8f.com
 .flashcat.cloud
+.flashduty.com
 .flashgame163.com
 .flashkrypton.com
 .flashmemoryworld.com
@@ -31231,6 +31236,7 @@
 .hbomick.com
 .hbooker.com
 .hboxs.com
+.hbpangu.net
 .hbpch.com
 .hbpengxi.com
 .hbpic5.com
@@ -70300,6 +70306,7 @@
 .wxmetro.net
 .wxmolegames.com
 .wxmpurl.cn
+.wxnacy.com
 .wxpangu.com
 .wxpmc.com
 .wxqcgc.com
@@ -71580,7 +71587,6 @@
 .xiaozhenpaotui.com
 .xiaozhenwaimai.com
 .xiaozhibaoxian.com
-.xiaozhibo.com
 .xiaozhimed.com
 .xiaozhiyun.com
 .xiaozhongjishu.com
