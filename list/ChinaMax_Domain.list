@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-18
-# 生成 2026-12-19 20:33:32 UTC
-# 上游 113574 条 → 保留 81190 条
+# 生成 2026-12-20 20:33:32 UTC
+# 上游 113579 条 → 保留 81190 条
 
 .0.zone
 .000.link
@@ -4030,6 +4030,7 @@
 .595.bet
 .59519.com
 .595818.com
+.5959.vip
 .59598.com
 .595dlxzbanone.com
 .595image.vip
@@ -5007,6 +5008,7 @@
 .86xq.com
 .86y.org
 .86yqy.com
+.87.vip
 .870.com
 .87111111.com
 .87130000.com
@@ -31458,7 +31460,6 @@
 .hczq.com
 .hczr.com
 .hczs.com
-.hczsbj.com
 .hczshb.com
 .hczyw.com
 .hd-english.com
@@ -32493,6 +32494,7 @@
 .hiu58.cn
 .hiveshared.com
 .hivi.com
+.hivoice.cn
 .hiwafer.com
 .hiwayslaw.com
 .hiwbb.com
@@ -68360,7 +68362,6 @@
 .weixiaoi.com
 .weixiaoqu.com
 .weixiaotong.com
-.weixiaov.club
 .weixin-001.com
 .weixin.com
 .weixin12315.com
@@ -70264,7 +70265,6 @@
 .wxgjyy.com
 .wxglyy.com
 .wxgmkt.com
-.wxgongkaike.com
 .wxgrcpa.com
 .wxgxjt.com
 .wxhaifa.com
@@ -71703,7 +71703,6 @@
 .xikuqi.com
 .xilaijian.com
 .xilanggufen.com
-.xilddt.com
 .xilexuan.com
 .xileyougame.com
 .xili.fan
@@ -71747,7 +71746,6 @@
 .xincai.com
 .xincailiao.com
 .xincainet.com
-.xincaise.com
 .xincaitong.net
 .xincanshu.com
 .xinceremed.com
@@ -76828,6 +76826,7 @@
 .yunzhijia.com
 .yunzhirencai.com
 .yunzhisec.com
+.yunzhisheng.cn
 .yunzhizao.net
 .yunzhonghe.com
 .yunzhu100.com
@@ -81100,6 +81099,7 @@
 .zzzyyy.com
 .zzzzaaaa.com
 2mdn-cn.net
+a.xttv.top
 activate.activation-v2.kaspersky.com
 activation-v2.kaspersky.com
 admob-cn.com
