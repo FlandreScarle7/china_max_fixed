@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-18
-# 生成 2026-12-20 20:33:32 UTC
-# 上游 113579 条 → 保留 81190 条
+# 生成 2026-12-21 20:33:35 UTC
+# 上游 113579 条 → 保留 81191 条
 
 .0.zone
 .000.link
@@ -8166,6 +8166,7 @@
 .asnowsz.com
 .aso100.com
 .aso114.com
+.asoasm.com
 .asp300.net
 .aspcms.com
 .aspiration-cn.com
@@ -22835,7 +22836,6 @@
 .ew80.com
 .ew80.net
 .ew80yun.com
-.ew9z.com
 .ewaga.com
 .ewang.com
 .ewaninfo.com
@@ -30907,7 +30907,6 @@
 .haoxiangmachine.com
 .haoxiaoguo.net
 .haoxingchen.com
-.haoxingcn.com
 .haoxingroup.com
 .haoxinpinggu.com
 .haoxintaikj.com
@@ -63787,6 +63786,7 @@
 .teddycc.com
 .tedushi.com
 .tedx.net
+.tedy.cc
 .teejia.com
 .teeqee.com
 .tefl-china.net
@@ -73134,6 +73134,7 @@
 .xunguagua.com
 .xunguanggame.com
 .xunhuai.com
+.xunhuanshuibeng.com
 .xunhupay.com
 .xunhuweb.com
 .xunicard.com
