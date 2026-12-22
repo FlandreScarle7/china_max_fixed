@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-18
-# 生成 2026-12-21 20:33:35 UTC
-# 上游 113579 条 → 保留 81191 条
+# 生成 2026-12-22 20:33:24 UTC
+# 上游 113579 条 → 保留 81194 条
 
 payload:
   - '+.0.zone'
@@ -1081,6 +1081,7 @@ payload:
   - '+.154800.com'
   - '+.155.com'
   - '+.1556.net'
+  - '+.1559.com'
   - '+.155idc.com'
   - '+.156186.com'
   - '+.156pay.com'
@@ -1719,6 +1720,7 @@ payload:
   - '+.211zph.com'
   - '+.212200.com'
   - '+.212300.com'
+  - '+.212313.com'
   - '+.2125.com'
   - '+.21373.com'
   - '+.2144.com'
@@ -10063,6 +10065,7 @@ payload:
   - '+.biliapi.com'
   - '+.bilibili.cc'
   - '+.bilibili.cn'
+  - '+.bilibili.co'
   - '+.bilibili.com'
   - '+.bilibili.tv'
   - '+.bilibili996.com'
@@ -31527,6 +31530,7 @@ payload:
   - '+.hdschina.com'
   - '+.hdschools.org'
   - '+.hdsdyyy.com'
+  - '+.hdslb.com'
   - '+.hdslb.net'
   - '+.hdsmgw.com'
   - '+.hdtonghe.com'
@@ -68455,7 +68459,6 @@ payload:
   - '+.welljoint.com'
   - '+.welllinkio.com'
   - '+.wellnj.com'
-  - '+.wellnode.com'
   - '+.wellpie.com'
   - '+.wellplas.com'
   - '+.wellreach.com'
