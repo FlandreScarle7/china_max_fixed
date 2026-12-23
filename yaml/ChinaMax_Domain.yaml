@@ -1,9 +1,9 @@
 # ChinaMax_Fixed —— 经国内 DNS 实测校验的中国大陆域名集合
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
-# GeoLite2 构建于 2026-12-18
-# 生成 2026-12-22 20:33:24 UTC
-# 上游 113579 条 → 保留 81194 条
+# GeoLite2 构建于 2026-12-22
+# 生成 2026-12-23 20:33:24 UTC
+# 上游 113579 条 → 保留 81195 条
 
 payload:
   - '+.0.zone'
@@ -16385,6 +16385,7 @@ payload:
   - '+.cnszxw.com'
   - '+.cnszyzz.com'
   - '+.cntaiping.com'
+  - '+.cntally.com'
   - '+.cntangka.com'
   - '+.cntaz.com'
   - '+.cntech.com'
@@ -20116,6 +20117,7 @@ payload:
   - '+.diymysite.com'
   - '+.diynova.com'
   - '+.diyring.cc'
+  - '+.diyzhen.com'
   - '+.dizalpharma.com'
   - '+.dizh.net'
   - '+.dizhimei.com'
@@ -59848,6 +59850,7 @@ payload:
   - '+.silkroadtechnologies.com'
   - '+.sillumin.com'
   - '+.siloon.com'
+  - '+.siludao.com'
   - '+.siluecai.com'
   - '+.sim800.com'
   - '+.simaguo.com'
@@ -68276,7 +68279,6 @@ payload:
   - '+.weileapp.com'
   - '+.weilegetu.com'
   - '+.weilekuiming.com'
-  - '+.weilenicetime.com'
   - '+.weileryiyt.com'
   - '+.weiliangsport.com'
   - '+.weiling.cn'
@@ -77097,7 +77099,6 @@ payload:
   - '+.yy.com'
   - '+.yy11.com'
   - '+.yy138.com'
-  - '+.yy1986.com'
   - '+.yy2169.com'
   - '+.yy2hd.com'
   - '+.yy845.com'
