@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-22
-# 生成 2026-12-23 20:33:24 UTC
-# 上游 113579 条 → 保留 81195 条
+# 生成 2026-12-24 20:33:25 UTC
+# 上游 113579 条 → 保留 81200 条
 
 .0.zone
 .000.link
@@ -10182,6 +10182,7 @@
 .biocompounds.com
 .biodx.com
 .bioeast.com
+.biogeeker.com
 .biogo.net
 .biogot.com
 .bioguoke.com
@@ -22930,6 +22931,7 @@
 .expohsp.com
 .expolifestyle.com
 .exponingbo.com
+.expoon.com
 .expoooo.com
 .expoquan.com
 .expowindow.com
@@ -25505,6 +25507,7 @@
 .gasfw.com
 .gasgoo.com
 .gasgood.com
+.gashr.com
 .gaspeedup.com
 .gaspim.com
 .gasshow.com
@@ -31533,6 +31536,7 @@
 .hdsdyyy.com
 .hdslb.com
 .hdslb.net
+.hdslb.org
 .hdsmgw.com
 .hdtonghe.com
 .hdtyre.com
@@ -66530,6 +66534,7 @@
 .upanok.com
 .upanshadu.com
 .upantool.com
+.upbz.net
 .upcave.com
 .upcdn.net
 .upchina.com
