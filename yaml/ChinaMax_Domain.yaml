@@ -1,9 +1,9 @@
 # ChinaMax_Fixed —— 经国内 DNS 实测校验的中国大陆域名集合
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
-# GeoLite2 构建于 2026-12-22
-# 生成 2026-12-24 20:33:25 UTC
-# 上游 113579 条 → 保留 81200 条
+# GeoLite2 构建于 2026-12-25
+# 生成 2026-12-25 20:33:25 UTC
+# 上游 113579 条 → 保留 81208 条
 
 payload:
   - '+.0.zone'
@@ -9771,6 +9771,7 @@ payload:
   - '+.beyebe.com'
   - '+.beyondbit.com'
   - '+.beyondcomparepro.com'
+  - '+.beyondfund.com'
   - '+.beyondh.com'
   - '+.beyonditsm.com'
   - '+.beyondq.com'
@@ -10067,6 +10068,7 @@ payload:
   - '+.bilibili.cn'
   - '+.bilibili.co'
   - '+.bilibili.com'
+  - '+.bilibili.net'
   - '+.bilibili.tv'
   - '+.bilibili996.com'
   - '+.bilibiligame.net'
@@ -13210,6 +13212,7 @@ payload:
   - '+.cgcable.com'
   - '+.cgcss.com'
   - '+.cgdbia.com'
+  - '+.cgdeuvip.com'
   - '+.cgdg.com'
   - '+.cgebio.com'
   - '+.cgebook.com'
@@ -26285,6 +26288,7 @@ payload:
   - '+.gfun.me'
   - '+.gfund.com'
   - '+.gfvip07ab.com'
+  - '+.gfvip08aa.com'
   - '+.gfxaa.com'
   - '+.gfxcamp.com'
   - '+.gfxtr1.com'
@@ -36931,6 +36935,7 @@ payload:
   - '+.ipadview.com'
   - '+.ipail.com'
   - '+.ipalfish.com'
+  - '+.ipampas.com'
   - '+.ipanda.cn'
   - '+.ipanda.com'
   - '+.ipanda.com.cn'
@@ -45214,6 +45219,7 @@ payload:
   - '+.lpmas.com'
   - '+.lpou.online'
   - '+.lppz.com'
+  - '+.lpq1688.com'
   - '+.lprcx.com'
   - '+.lpsckf.com'
   - '+.lpspt.com'
@@ -48036,6 +48042,7 @@ payload:
   - '+.moetuji.com'
   - '+.moex.ink'
   - '+.moeyuuko.com'
+  - '+.mofang.com'
   - '+.mofangchuxing.com'
   - '+.mofangge.com'
   - '+.mofanghr.com'
@@ -79903,6 +79910,7 @@ payload:
   - '+.zjyhjsjt.com'
   - '+.zjyhqy.com'
   - '+.zjyingcai.com'
+  - '+.zjyinzuo.com'
   - '+.zjyiyuan.com'
   - '+.zjykrc.com'
   - '+.zjylgroup.com'
