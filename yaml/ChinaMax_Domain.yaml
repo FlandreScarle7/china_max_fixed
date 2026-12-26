@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-25
-# 生成 2026-12-25 20:33:25 UTC
-# 上游 113579 条 → 保留 81208 条
+# 生成 2026-12-26 20:33:31 UTC
+# 上游 113579 条 → 保留 81217 条
 
 payload:
   - '+.0.zone'
@@ -2525,6 +2525,7 @@ payload:
   - '+.371bus.com'
   - '+.371love.com'
   - '+.37201.com'
+  - '+.3721.vip'
   - '+.3721520.com'
   - '+.37274.com'
   - '+.372951b2210301.beer'
@@ -10092,6 +10093,7 @@ payload:
   - '+.bilinl.com'
   - '+.biliui.com'
   - '+.bilive.com'
+  - '+.bilivideo.cn'
   - '+.biliyu.com'
   - '+.bill-jc.com'
   - '+.billchn.com'
@@ -14800,6 +14802,7 @@ payload:
   - '+.chintanneng.com'
   - '+.chintautomation.com'
   - '+.chintautoparts.com'
+  - '+.chintim.com'
   - '+.chinulture.com'
   - '+.chipcoo.com'
   - '+.chipcreation.com'
@@ -19418,6 +19421,7 @@ payload:
   - '+.demo8.com'
   - '+.demodashi.com'
   - '+.demogic.com'
+  - '+.demonlee.tech'
   - '+.demososo.com'
   - '+.denachina.com'
   - '+.denaircompressor.com'
@@ -22188,6 +22192,7 @@ payload:
   - '+.ekimmigration.com'
   - '+.eking-tech.com'
   - '+.ekingair.com'
+  - '+.eks0451.com'
   - '+.ekuaibao.com'
   - '+.ekumao.com'
   - '+.ekumb.com'
@@ -25253,6 +25258,7 @@ payload:
   - '+.gainda.net'
   - '+.gaineng.net'
   - '+.gainet.com'
+  - '+.gainscha.com'
   - '+.gaintop.com'
   - '+.gairuo.com'
   - '+.gaisen.ltd'
@@ -51373,6 +51379,7 @@ payload:
   - '+.oms-elevator.com'
   - '+.omsheji.com'
   - '+.omso2o.com'
+  - '+.omycar.cc'
   - '+.onccc.com'
   - '+.oncdp.com'
   - '+.onceai.com'
@@ -54173,6 +54180,7 @@ payload:
   - '+.qinglianfood.com'
   - '+.qingliange.com'
   - '+.qingliezhiquan.com'
+  - '+.qinglin.net'
   - '+.qingline.net'
   - '+.qinglingvip.com'
   - '+.qinglinong.com'
@@ -66505,6 +66513,7 @@ payload:
   - '+.unlimithealth.com'
   - '+.unn114.com'
   - '+.unncahs.net'
+  - '+.unnnnn.com'
   - '+.unogenius.com'
   - '+.unomedicalgroup.com'
   - '+.unparts.net'
@@ -70283,7 +70292,6 @@ payload:
   - '+.wxgjyy.com'
   - '+.wxglyy.com'
   - '+.wxgmkt.com'
-  - '+.wxgrcpa.com'
   - '+.wxgxjt.com'
   - '+.wxhaifa.com'
   - '+.wxhand.com'
@@ -72015,6 +72023,7 @@ payload:
   - '+.xinluex.com'
   - '+.xinlvyy.com'
   - '+.xinmaizj.com'
+  - '+.xinmanduo.com'
   - '+.xinmanhua.net'
   - '+.xinmaotao.net'
   - '+.xinmei365.com'
