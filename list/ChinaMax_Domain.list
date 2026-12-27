@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-25
-# 生成 2026-12-26 20:33:31 UTC
-# 上游 113579 条 → 保留 81217 条
+# 生成 2026-12-27 20:33:30 UTC
+# 上游 113579 条 → 保留 81225 条
 
 .0.zone
 .000.link
@@ -5622,6 +5622,7 @@
 .98eye.com
 .98mp.com
 .98nice.com
+.98t.la
 .98tsg.com
 .98w.co
 .98weixin.com
@@ -6089,6 +6090,7 @@
 .actcn.net
 .acthao.com
 .actifchina.net
+.actime.net
 .actions-semi.com
 .actionsky.com
 .activation-gp.com
@@ -10093,6 +10095,7 @@
 .biliui.com
 .bilive.com
 .bilivideo.cn
+.bilivideo.com
 .biliyu.com
 .bill-jc.com
 .billchn.com
@@ -26423,6 +26426,7 @@
 .ghsense.com
 .ghsl.cn
 .ghsmc.com
+.ghsmpwalmart.com
 .ght-china.com
 .ght120.com
 .ghtech.com
@@ -30144,6 +30148,7 @@
 .gzxyh.com
 .gzxyprint.com
 .gzxzjy.com
+.gzyajs.com
 .gzyangai.com
 .gzybao.com
 .gzycdy.com
@@ -33897,7 +33902,6 @@
 .httingshu.com
 .httpcanary.com
 .httpdns.bcelive.com
-.httpdns.bilivideo.com
 .httpdns.pro
 .httpdns.volcengineapi.com
 .httpdns1.cc.cdnhwc5.com
@@ -35412,7 +35416,6 @@
 .hznet.tv
 .hznetwk.com
 .hznews.com
-.hznrkj.com
 .hznsh.com
 .hzntjt.com
 .hznzcn.com
@@ -47500,6 +47503,7 @@
 .miidii.tech
 .miidim.com
 .miiee.com
+.miiiw.com
 .miiiw.net
 .miinsurtech.com
 .miit-icdc.org
@@ -51756,6 +51760,7 @@
 .oupaigroup.com
 .oupeng.com
 .oupengcloud.net
+.oupula.com
 .our360vr.com
 .ourai.ws
 .ourail.com
@@ -57006,6 +57011,7 @@
 .scdcs.net
 .scdn.io
 .scdng.com
+.scdno.com
 .scdri.com
 .scdyjyzx.com
 .scdyzx.com
@@ -66975,6 +66981,7 @@
 .versa-ai.com
 .versetech.space
 .vertical-china.com
+.very361.com
 .veryapex.com
 .veryark.com
 .verycd.com
@@ -78611,6 +78618,7 @@
 .zhinianboke.com
 .zhinikefu.com
 .zhiniu8.com
+.zhinvnetwork.com
 .zhipeix.com
 .zhiper.com
 .zhipianbang.com
