@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-25
-# 生成 2026-12-27 20:33:30 UTC
-# 上游 113579 条 → 保留 81225 条
+# 生成 2026-12-28 20:33:31 UTC
+# 上游 113579 条 → 保留 81240 条
 
 .0.zone
 .000.link
@@ -3369,6 +3369,7 @@
 .51niux.com
 .51nod.com
 .51offer.com
+.51open.net
 .51opone.com
 .51p.co
 .51panhuo.com
@@ -3965,6 +3966,7 @@
 .5858xs.com
 .58620888.com
 .5866.com
+.586jz.com
 .587image.com
 .5884.com
 .5888.tv
@@ -4880,6 +4882,7 @@
 .80day.com
 .80dd7626911042.beer
 .80dongli.com
+.80kongjian.com
 .80paper.com
 .80shihua.com
 .80sjy.net
@@ -4938,6 +4941,7 @@
 .833006.net
 .83335888.com
 .8336.com
+.8383.vip
 .838413.com
 .838dz.com
 .83934.com
@@ -6001,6 +6005,7 @@
 .absoloop.com
 .abtnetworks.com
 .abupdate.com
+.abuquant.com
 .abuyun.com
 .aby.pub
 .ac.fun
@@ -8282,6 +8287,7 @@
 .aunload.com
 .auok.run
 .aupu.net
+.aura-el.com
 .auroapi.com
 .aurogon.com
 .auromcs.com
@@ -10096,6 +10102,7 @@
 .bilive.com
 .bilivideo.cn
 .bilivideo.com
+.bilivideo.net
 .biliyu.com
 .bill-jc.com
 .billchn.com
@@ -11514,6 +11521,7 @@
 .bucid.com
 .buckydrop.com
 .bucuo100.com
+.bucuoba.com
 .budao.com
 .budiankj.com
 .budikeji.com
@@ -24700,6 +24708,7 @@
 .fscmjt.com
 .fscsps.com
 .fsdxzhpt.com
+.fsecity.com
 .fseig.com
 .fseport.com
 .fsesa.com
@@ -27839,6 +27848,7 @@
 .gumade.com
 .gumang.com
 .gumaor.com
+.gumeng.net
 .gumingnc.com
 .gumo.pro
 .gumodels.com
@@ -30909,6 +30919,7 @@
 .haotoys.com
 .haott.com
 .haotu3.com
+.haotui.com
 .haouc.com
 .haowa.com
 .haowallpaper.com
@@ -35048,6 +35059,7 @@
 .hy628.com
 .hy9698.com
 .hyagv.com
+.hyahm.com
 .hyaimed.com
 .hybase.com
 .hybbs.net
@@ -42736,6 +42748,7 @@
 .kuozang.com
 .kuozhan.net
 .kupao.com
+.kuqin.com
 .kuraboshanghai.com
 .kureader.com
 .kurobbs.com
@@ -54905,6 +54918,7 @@
 .queniugslb.com
 .queniugslb.net
 .queniugt.com
+.queniugv.com
 .queniugz.com
 .queniuhg.com
 .queniuhl.com
@@ -75027,6 +75041,7 @@
 .yishalai.com
 .yishan168.com
 .yishang.cc
+.yishangwang.com
 .yishangye.com
 .yishengfanyi.com
 .yishihui.com
