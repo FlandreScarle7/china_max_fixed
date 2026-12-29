@@ -1,9 +1,9 @@
 # ChinaMax_Fixed —— 经国内 DNS 实测校验的中国大陆域名集合
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
-# GeoLite2 构建于 2026-12-25
-# 生成 2026-12-28 20:33:31 UTC
-# 上游 113579 条 → 保留 81240 条
+# GeoLite2 构建于 2026-12-29
+# 生成 2026-12-29 20:34:14 UTC
+# 上游 113614 条 → 保留 81268 条
 
 .0.zone
 .000.link
@@ -5627,6 +5627,7 @@
 .98mp.com
 .98nice.com
 .98t.la
+.98tang.com
 .98tsg.com
 .98w.co
 .98weixin.com
@@ -7236,6 +7237,9 @@
 .allrace.com
 .allred.vip
 .allsafeip.com
+.allsaints.tv
+.allsaintsapp.cn
+.allsaintsm.com
 .allsaintsmusic.com
 .allsenseww.com
 .allstatics.com
@@ -8177,6 +8181,11 @@
 .aso100.com
 .aso114.com
 .asoasm.com
+.asofme.cn
+.asofme.com
+.asofone.cn
+.asofone.com
+.asofone.xyz
 .asp300.net
 .aspcms.com
 .aspiration-cn.com
@@ -8721,6 +8730,7 @@
 .baiduux.com
 .baiduxiaodai.com
 .baiduxiaoshuo.com
+.baiduyijian.com
 .baieryk.com
 .baifang.in
 .baifangzh.com
@@ -10079,6 +10089,7 @@
 .bilibili.net
 .bilibili.tv
 .bilibili996.com
+.bilibiligame.co
 .bilibiligame.net
 .bilibilihelper.com
 .bilibilipay.com
@@ -12743,6 +12754,7 @@
 .cddscj.com
 .cddsgk.com
 .cddwlkj.com
+.cddyjy.com
 .cdea4d2cb10261.beer
 .cdeaa.com
 .cded23c0b11011.beer
@@ -13259,6 +13271,7 @@
 .cgreentown.com
 .cgris.net
 .cgrzzl.com
+.cgsan.com
 .cgsec.com
 .cgsoft.net
 .cgt48.com
@@ -18313,6 +18326,7 @@
 .cys.world
 .cysq.com
 .cystool.com
+.cysuo.com
 .cyswkj.com
 .cyswxa.com
 .cysy-cn.com
@@ -19291,6 +19305,7 @@
 .dealsmake.com
 .deansys.com
 .dear520dear.com
+.dearedu.com
 .dearisland.com
 .deartree.com
 .dearxuan.com
@@ -20662,6 +20677,7 @@
 .douban.com
 .doubao-dev.com
 .doubao.com
+.doubao.link
 .doubaoapps.com
 .doubaozhidao.com
 .doubean.com
@@ -39156,6 +39172,7 @@
 .jittbang.com
 .jituofuture.com
 .jiu-b.com
+.jiuaidu.com
 .jiuaizhihe.com
 .jiuanchem.com
 .jiuanyy.com
@@ -41583,6 +41600,7 @@
 .kdclub.net
 .kdcnu.com
 .kdf.ink
+.kdgalaxy.com
 .kdgcsoft.com
 .kdhj-edu.net
 .kdige.com
@@ -41741,7 +41759,6 @@
 .kenfor.com
 .kengdie.com
 .kengic.com
-.kengwan.com
 .keniu.com
 .keniub.com
 .kenjieer.com
@@ -46447,6 +46464,7 @@
 .maodouapp.com
 .maodouketang.com
 .maoer.com
+.maoercdn.com
 .maogang.com
 .maogepingbeauty.com
 .maogp.com
@@ -47699,6 +47717,7 @@
 .minigui.org
 .minihaowan.com
 .minimaituan.com
+.minimax.cn
 .minimaxi.com
 .mining120.com
 .mininglamp.com
@@ -48031,6 +48050,7 @@
 .modb.pro
 .modelers.cn
 .modelltd.com
+.modelscope.cn
 .modelwhale.com
 .modeng178.com
 .modengtianshi.com
@@ -53913,6 +53933,7 @@
 .qianwanku.com
 .qianwen.com
 .qianwenai.com
+.qianwenaiapi.com
 .qianxiangbank.com
 .qianxibj.net
 .qianximiye.com
@@ -59878,6 +59899,7 @@
 .siliaobaba.com
 .siliaokelijixie.com
 .silicon-magic.com
+.siliconflow.cn
 .silicongo.com
 .siliconvisionlabs.com
 .silikron.com
@@ -60296,6 +60318,7 @@
 .sjzhr.com
 .sjzhushou.com
 .sjzjkqgs.com
+.sjzjtjt.com
 .sjzkz.com
 .sjzlg.com
 .sjzlygf.com
@@ -63584,6 +63607,7 @@
 .tapotiexie.com
 .tappile.com
 .tapque.com
+.tapsvc.com
 .taptap.cn
 .taptap.com
 .taptapcode.com
@@ -65287,6 +65311,7 @@
 .tqcp.net
 .tqcpc.com
 .tqcrane.com
+.tqcto.com
 .tqdianbiao.com
 .tqedu.net
 .tqhj88.com
@@ -74944,6 +74969,7 @@
 .yinxianggame.com
 .yinxiangmall.com
 .yinxiangqingyang.com
+.yinxiangwuye.com
 .yinxiao.com
 .yinxiaobao.net
 .yinxinbh.com
@@ -74984,6 +75010,7 @@
 .yiqi.com
 .yiqi35.com
 .yiqi4.com
+.yiqiaigc.com
 .yiqianbao.com
 .yiqianbao.net
 .yiqianlian.com
@@ -79918,6 +79945,7 @@
 .zjxindongyang.com
 .zjxindu.com
 .zjxinghe.com
+.zjxingyun.xin
 .zjxinyun.com
 .zjxjrc.com
 .zjxlmb.com
