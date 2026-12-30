@@ -2,8 +2,8 @@
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
 # GeoLite2 构建于 2026-12-29
-# 生成 2026-12-29 20:34:14 UTC
-# 上游 113614 条 → 保留 81268 条
+# 生成 2026-12-30 20:34:15 UTC
+# 上游 113617 条 → 保留 81274 条
 
 payload:
   - '+.0.zone'
@@ -4195,6 +4195,7 @@ payload:
   - '+.5s5j.com'
   - '+.5s886.com'
   - '+.5seals.com'
+  - '+.5see.com'
   - '+.5shubook.com'
   - '+.5snow.com'
   - '+.5sw.com'
@@ -12283,6 +12284,7 @@ payload:
   - '+.casnb.com'
   - '+.casp.hk'
   - '+.casqy.com'
+  - '+.cass.cn'
   - '+.casszzy.com'
   - '+.castbd.com'
   - '+.castiron-bathtub.com'
@@ -22062,6 +22064,7 @@ payload:
   - '+.eff85fd9610292.beer'
   - '+.effapp.com'
   - '+.efficient.hk'
+  - '+.effirst.com'
   - '+.efglobal-gy.com'
   - '+.efindtravel.com'
   - '+.efl-tech.com'
@@ -22640,6 +22643,7 @@ payload:
   - '+.esgforum.com'
   - '+.esgz.com'
   - '+.eshangle.com'
+  - '+.esheep.com'
   - '+.eshenlin.com'
   - '+.eshimin.com'
   - '+.eshine-logistics.com'
@@ -51652,6 +51656,7 @@ payload:
   - '+.orcadt.com'
   - '+.orchome.com'
   - '+.orcode.com'
+  - '+.ordchaos.com'
   - '+.orderorigin.com'
   - '+.ordinaryroad.tech'
   - '+.ordosbank.com'
@@ -51710,6 +51715,7 @@ payload:
   - '+.osbzr.com'
   - '+.osc.cool'
   - '+.oscaches.com'
+  - '+.oschina.cn'
   - '+.oschina.net'
   - '+.oscs1024.com'
   - '+.osechina.com'
