@@ -1,9 +1,9 @@
 # ChinaMax_Fixed —— 经国内 DNS 实测校验的中国大陆域名集合
 # 上游 blackmatrix7/ios_rule_script ChinaMax_Domain
 # 判据 国内解析器解出的 A 记录在 MaxMind GeoLite2 中 country=CN（不含 HK/MO/TW）
-# GeoLite2 构建于 2026-12-29
-# 生成 2026-12-31 20:34:17 UTC
-# 上游 113673 条 → 保留 81328 条
+# GeoLite2 构建于 2027-01-01
+# 生成 2027-01-01 20:34:18 UTC
+# 上游 113673 条 → 保留 81327 条
 
 payload:
   - '+.0.zone'
@@ -21581,7 +21581,6 @@ payload:
   - '+.e80fb4ced1015.beer'
   - '+.e836g.com'
   - '+.e88u.com'
-  - '+.e8cfdb0ee10272.beer'
   - '+.e9898.com'
   - '+.ea-china.com'
   - '+.ea-retina.com'
@@ -21739,7 +21738,6 @@ payload:
   - '+.eazypharm.com'
   - '+.eazytec-cloud.com'
   - '+.eb-ind.com'
-  - '+.eb10c842d10291.beer'
   - '+.eb80.com'
   - '+.ebadu.net'
   - '+.ebaina.com'
@@ -23121,7 +23119,6 @@ payload:
   - '+.f.cx'
   - '+.f008.com'
   - '+.f015dfc4510292.beer'
-  - '+.f049443d111032.beer'
   - '+.f0580.com'
   - '+.f0758.com'
   - '+.f09qgja1.com'
@@ -23142,7 +23139,6 @@ payload:
   - '+.f419a55f61023.beer'
   - '+.f41g.com'
   - '+.f49f8e0421015.beer'
-  - '+.f4a107d7a11012.beer'
   - '+.f4b2ed8f711011.beer'
   - '+.f4e2a302f1016.beer'
   - '+.f537.com'
@@ -23162,7 +23158,6 @@ payload:
   - '+.f7aa9093710281.beer'
   - '+.f7e84829210281.beer'
   - '+.f800909401015.beer'
-  - '+.f831fb9ce11031.beer'
   - '+.fa-part.com'
   - '+.fa-today.com'
   - '+.fa-tojoin.com'
@@ -26347,6 +26342,7 @@ payload:
   - '+.gfttek.com'
   - '+.gfun.me'
   - '+.gfund.com'
+  - '+.gfvip05an.com'
   - '+.gfvip07ab.com'
   - '+.gfvip08aa.com'
   - '+.gfxaa.com'
@@ -31043,6 +31039,7 @@ payload:
   - '+.happydino.com'
   - '+.happyelements.com'
   - '+.happyeo.com'
+  - '+.happyev.com'
   - '+.happyhorse.cn'
   - '+.happyjuzi.com'
   - '+.happylivelife.com'
@@ -64633,6 +64630,7 @@ payload:
   - '+.tinengwang.com'
   - '+.tinetcloud.com'
   - '+.tinfinite.com'
+  - '+.ting27.com'
   - '+.tingbook.com'
   - '+.tingchewei.net'
   - '+.tinghaohr.com'
@@ -66702,6 +66700,7 @@ payload:
   - '+.uqee.com'
   - '+.uqeegame.com'
   - '+.uqiba.com'
+  - '+.uqidata.com'
   - '+.uqidong.com'
   - '+.uqidong.net'
   - '+.uqipower.com'
